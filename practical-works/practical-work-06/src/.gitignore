@@ -1,0 +1,38 @@
+# Зависимости (устанавливаются локально через npm install)
+node_modules/
+.pnp
+.pnp.js
+
+# Сборка проекта (генерируется при деплое)
+dist/
+dist-ssr/
+build/
+
+# Секретные ключи и переменные окружения (НИКОГДА не пушить в Git)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Логи ошибок
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Настройки редакторов кода (VS Code, WebStorm и др.)
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Системные файлы Windows и macOS
+Thumbs.db
+Desktop.ini
+.DS_Store
